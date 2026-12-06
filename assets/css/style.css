@@ -2136,6 +2136,8 @@ html:not(.js) .bl-tools, html:not(.js) .bl-more { display: none; }
 /* yazı içi görsel (6 Aralık 2026): başlığın altında, yazı sütunu genişliğinde, yuvarlak köşeli; altında kısa açıklama */
 .by-fig { margin: 2px 0 4px; display: flex; flex-direction: column; gap: 8px; }
 .by-fig img { display: block; width: 100%; height: auto; aspect-ratio: 1264 / 848; object-fit: cover; border-radius: 14px; background: #e9eae7; }
+.by-fig--dik { width: min(100%, 440px); margin-inline: auto; }
+.by-fig--dik img { aspect-ratio: 896 / 1200; }
 .by-fig figcaption { font-size: 13px; line-height: 1.5; color: var(--gri-3); }
 /* içindekiler */
 .by-toc { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px; border-radius: 14px; background: var(--beyaz); box-shadow: inset 0 0 0 1px var(--cizgi); }
