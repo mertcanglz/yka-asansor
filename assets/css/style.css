@@ -2138,6 +2138,8 @@ html:not(.js) .bl-tools, html:not(.js) .bl-more { display: none; }
 .by-fig img { display: block; width: 100%; height: auto; aspect-ratio: 1264 / 848; object-fit: cover; border-radius: 14px; background: #e9eae7; }
 .by-fig--dik { width: min(100%, 440px); margin-inline: auto; }
 .by-fig--dik img { aspect-ratio: 896 / 1200; }
+/* geniş bölge görseli (6 Aralık 2026): 21:9, yükseklikte az yer kaplar */
+.by-fig--genis img { aspect-ratio: 1584 / 672; }
 /* dikey görsel metnin yanında (6 Aralık 2026): mobilde üstte tam genişlik, 600px üstünde sağda sabit sütun, yazı solda akar */
 .by-yan { display: flex; flex-direction: column; gap: 10px; }
 .by-yan__m { display: flex; flex-direction: column; gap: 10px; }
