@@ -348,7 +348,7 @@ geçirilir (fiyat ve yönetmelik değişiklikleri). Başlıktaki yıl güncellen
   - Önbellek: CSS, JS, yazı tipi ve görsellere uzun süre; HTML'e kısa süre.
   - `ErrorDocument 404`.
   - Geçici test adresinde `X-Robots-Tag: noindex`. **Yayın günü kaldırılacak.**
-- İsteğe bağlı: `llms.txt` (yapay zekâ için site özeti). Etkisi kanıtlanmadı, düşük öncelik.
+- `llms.txt` (yapay zekâ için site özeti): **kesin yapılacak** (kullanıcı kararı, 6 Aralık 2026); alan adı netleşince mutlak adreslerle.
 
 ### 5.4 Hız (Core Web Vitals) hedefleri: mobil, 4G
 
@@ -383,7 +383,7 @@ geçirilir (fiyat ve yönetmelik değişiklikleri). Başlıktaki yıl güncellen
 
 ## 6. Yayın günü kontrol listesi
 
-1. Test adresindeki `noindex`'i kaldır; canlı alan adında `robots.txt` ve `sitemap.xml` doğru mu bak.
+1. Test adresindeki `noindex`'i kaldır; canlı alan adında `robots.txt`, `sitemap.xml` ve `llms.txt` doğru mu bak.
 2. **Google Search Console:** alan adı mülkü (DNS TXT doğrulama), site haritası gönderimi,
    ana sayfalar için "URL denetimi → dizine eklenmesini iste".
 3. **Bing Webmaster Tools:** Search Console'dan içe aktar. Bing, ChatGPT ve Copilot

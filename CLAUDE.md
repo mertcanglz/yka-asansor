@@ -239,6 +239,29 @@ Sitede **iletişim/teklif formu** (ad soyad, e-posta, telefon), **Google Analyti
   Manrope (değişken, 300–600) + Newsreader italik 500, `woff2`, Türkçe karakterler için latin + latin-ext
   alt kümesi, `font-display: swap`, ana yazı tipi `<link rel="preload">`. Toplam ~100 KB hedef.
 
+## Alan adı ve hosting netleşince yapılacaklar (kesin, isteğe bağlı değil)
+
+Kullanıcı kararı (6 Aralık 2026): alan adı ve Alastyr hosting netleşir netleşmez aşağıdakilerin **hepsi** yapılır.
+Hiçbiri "isteğe bağlı" ya da "düşük öncelik" sayılmaz. Yayın günü adımları ayrıca `docs/seo-yol-haritasi.md` Bölüm 6'da.
+
+1. **`form-gonder.php`**: iletişim, teklif ve hızlı teklif formlarını SMTP ile `info@<alan adı>`'na gönderir
+   (bkz. Teknoloji). Yazılınca tüm formlar gerçek gönderimle test edilir.
+2. **`llms.txt`**: yapay zekâ araçları (ChatGPT, Perplexity vb.) için site özeti: firma bilgileri, hizmetler,
+   sistemler, hizmet bölgeleri, blog yazılarının listesi; mutlak adreslerle. Kök dizine konur.
+3. **`robots.txt`**: her şeye izin, site haritası satırı; yapay zekâ arama botları engellenmez.
+4. **`sitemap.xml`**: indekslenecek tüm sayfalar + `lastmod` (teklif formu ve 404 hariç).
+5. **`.htaccess`**: HTTPS ve tek adrese 301, sıkıştırma, önbellek süreleri, `ErrorDocument 404 /404.html`.
+6. **Paylaşım görseli ve adresler**: tüm sayfalara mutlak `og:image` (1200×630), `og:url`, `canonical`
+   (bkz. İşletme bilgileri → Paylaşım görseli; sayfalardaki `TODO (alan adı kesinleşince)` yorumları).
+7. **E-posta**: alan adı `ykaasansor.com` değilse sitedeki tüm `info@ykaasansor.com` adresleri değiştirilir.
+8. **Test etiketini kaldır**: tüm sayfalardaki `data-test-yayini` noindex satırları silinir.
+9. **Yayın günü kontrolleri**: Search Console, Bing, Yandex, Google İşletme Profili, GA4 ve çerez onayı testi,
+   Lighthouse (`docs/seo-yol-haritasi.md` Bölüm 6).
+
+Alan adından bağımsız ama hâlâ açık: Facebook ve LinkedIn ikonları `[FACEBOOK]` / `[LINKEDIN]` yer tutucusuna
+gidiyor (hesap adresleri gelince işlenir, hesap yoksa ikonlar kaldırılır); 8 semt yazısında kapak yok (Çakmak,
+Dragos, Şerifali, Samandıra, Sarıgazi, Soğanlık, Taşdelen, Yenidoğan; yalnızca uygun lisanslı gerçek fotoğraf).
+
 ## İşletme bilgileri (doldurulacak)
 
 Aşağıdaki `TODO` alanları sitede yer tutucu olarak duruyor. Kullanıcı bilgi verdikçe
