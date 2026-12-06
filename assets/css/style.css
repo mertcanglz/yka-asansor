@@ -2138,6 +2138,15 @@ html:not(.js) .bl-tools, html:not(.js) .bl-more { display: none; }
 .by-fig img { display: block; width: 100%; height: auto; aspect-ratio: 1264 / 848; object-fit: cover; border-radius: 14px; background: #e9eae7; }
 .by-fig--dik { width: min(100%, 440px); margin-inline: auto; }
 .by-fig--dik img { aspect-ratio: 896 / 1200; }
+/* dikey görsel metnin yanında (6 Aralık 2026): mobilde üstte tam genişlik, 600px üstünde sağda sabit sütun, yazı solda akar */
+.by-yan { display: flex; flex-direction: column; gap: 10px; }
+.by-yan__m { display: flex; flex-direction: column; gap: 10px; }
+@media (min-width: 600px) {
+  .by-yan { display: grid; grid-template-columns: minmax(0, 1fr) clamp(200px, 32%, 260px); column-gap: 32px; align-items: start; }
+  .by-yan > .by-fig--dik { grid-column: 2; grid-row: 1; width: 100%; margin: 4px 0 0; }
+  .by-yan > .by-yan__m { grid-column: 1; grid-row: 1; }
+}
+@media (min-width: 1024px) { .by-yan__m { gap: 18px; } }
 .by-fig figcaption { font-size: 13px; line-height: 1.5; color: var(--gri-3); }
 /* içindekiler */
 .by-toc { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px; border-radius: 14px; background: var(--beyaz); box-shadow: inset 0 0 0 1px var(--cizgi); }
