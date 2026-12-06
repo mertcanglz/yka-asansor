@@ -833,6 +833,10 @@ html.js:not(.hw) .hx-sec--3::after { content: ""; position: absolute; left: 0; r
 .post { display: flex; align-items: stretch; gap: 14px; height: 132px; padding: 12px; border-radius: 14px; background: var(--beyaz); box-shadow: inset 0 0 0 1px var(--cizgi); color: var(--murekkep); text-decoration: none; transition: box-shadow .3s, transform .4s var(--ease); }
 .post:hover, .post:active { color: var(--murekkep); box-shadow: inset 0 0 0 1px var(--murekkep); }
 .post__img { flex: 0 0 108px; width: 108px; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; color: rgba(255, 255, 255, .92); transition: transform .5s var(--ease); }
+/* ana sayfa blog şeridinde kapak görseli (6 Aralık 2026): kutuyu kaplar, görsel varsa simge gizlenir */
+.post__img { position: relative; }
+.post__img-g { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--op, 50% 50%); }
+.post__img:has(.post__img-g) svg { display: none; }
 .pc-bakim { background: linear-gradient(140deg, #3877f4, #1539c6); }
 .pc-kontrol { background: linear-gradient(140deg, #47b274, #1f7a43); }
 .pc-modern { background: linear-gradient(140deg, #5a6773, #2b3238); }
